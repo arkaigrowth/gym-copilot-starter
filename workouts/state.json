@@ -1,0 +1,19 @@
+{
+  "schema_version": "workout_state.v0",
+  "updated_at": "2026-01-05",
+  "program_id": "example-full-body",
+  "position": {
+    "week": null,
+    "next_day": 1,
+    "next_template_id": "example-full-body-a",
+    "note": "One-template starter. After you author your own program with docs/template-authoring.md, re-point next_template_id (or rerun node scripts/workout_state.mjs to rebuild this file)."
+  },
+  "active_session": null,
+  "deferred": [],
+  "last_completed": {
+    "session_id": "2026-01-05-full-body-a",
+    "date": "2026-01-05",
+    "template_id": "example-full-body-a"
+  },
+  "note": "Derived cache. workouts/sessions/*.json are the source of truth; rebuild with: node scripts/workout_state.mjs"
+}

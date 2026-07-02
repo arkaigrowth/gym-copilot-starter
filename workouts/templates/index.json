@@ -1,0 +1,13 @@
+{
+  "schema_version": "workout_template_index.v1",
+  "templates": [
+    {
+      "template_id": "example-full-body-a",
+      "display_name": "Example Full Body A",
+      "day_name": "Full Body A",
+      "week": null,
+      "day_number": 1,
+      "path": "workouts/templates/example-full-body-a.json"
+    }
+  ]
+}

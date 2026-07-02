@@ -1,0 +1,182 @@
+{
+  "schema_version": "workout_exercises.v2",
+  "updated_at": "2026-01-05",
+  "exercises": [
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "goblet_squat",
+      "display_name": "Goblet Squat",
+      "aliases": ["goblet squat", "db goblet squat", "kettlebell goblet squat", "kb goblet squat"],
+      "primary_pattern": "squat",
+      "primary_muscles": ["quadriceps", "glutes"],
+      "secondary_muscles": ["adductors", "core"],
+      "equipment": "dumbbell",
+      "default_load_basis": "single_dumbbell",
+      "permanent_notes": [
+        "Hold one dumbbell or kettlebell vertically against the chest; the load number is that one weight.",
+        "Sit down between the hips with the torso tall and the knees tracking over the toes."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "dumbbell_bench_press",
+      "display_name": "Dumbbell Bench Press",
+      "aliases": ["db bench", "dumbbell bench", "flat db press", "db bench press"],
+      "primary_pattern": "horizontal_press",
+      "primary_muscles": ["chest"],
+      "secondary_muscles": ["triceps", "front delts"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "One dumbbell per hand; the load number is per hand, not the total.",
+        "Lower under control to a light chest stretch, then press without flaring the elbows wide."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "ring_row",
+      "display_name": "Ring Row",
+      "aliases": ["inverted row", "bodyweight row", "ring rows", "trx row"],
+      "primary_pattern": "horizontal_pull",
+      "primary_muscles": ["upper back", "lats"],
+      "secondary_muscles": ["biceps", "rear delts"],
+      "equipment": "rings",
+      "default_load_basis": "bodyweight_only",
+      "permanent_notes": [
+        "Adjust foot position to hit the target reps: feet further forward makes it harder.",
+        "Pull the rings toward the ribs with the shoulder blades back and down."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "lat_pulldown",
+      "display_name": "Lat Pulldown",
+      "aliases": ["pulldown", "cable pulldown", "lat pull down"],
+      "primary_pattern": "vertical_pull",
+      "primary_muscles": ["lats"],
+      "secondary_muscles": ["biceps", "upper back"],
+      "equipment": "machine",
+      "default_load_basis": "machine_stack",
+      "permanent_notes": [
+        "The load number is the number shown on the machine stack.",
+        "Drive the elbows down toward the pockets; avoid leaning back to heave the weight."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "romanian_deadlift_dumbbell",
+      "display_name": "Romanian Deadlift (Dumbbell)",
+      "aliases": ["db rdl", "dumbbell rdl", "romanian deadlift", "rdl"],
+      "primary_pattern": "hinge",
+      "primary_muscles": ["hamstrings", "glutes"],
+      "secondary_muscles": ["lower back", "forearms"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "One dumbbell per hand; the load number is per hand.",
+        "Push the hips back with soft knees, feel the hamstring stretch, keep the dumbbells close to the legs."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "overhead_press_dumbbell",
+      "display_name": "Overhead Press (Dumbbell)",
+      "aliases": ["db ohp", "shoulder press", "dumbbell shoulder press", "db shoulder press", "ohp"],
+      "primary_pattern": "vertical_press",
+      "primary_muscles": ["shoulders"],
+      "secondary_muscles": ["triceps", "upper chest"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "One dumbbell per hand; the load number is per hand.",
+        "Press overhead without over-arching the lower back; keep the ribs down."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "plank",
+      "display_name": "Plank",
+      "aliases": ["front plank", "forearm plank"],
+      "primary_pattern": "core",
+      "primary_muscles": ["core"],
+      "secondary_muscles": ["shoulders", "glutes"],
+      "equipment": "bodyweight",
+      "default_load_basis": "bodyweight_only",
+      "permanent_notes": [
+        "Timed hold: log the seconds in duration_seconds and leave reps null.",
+        "Squeeze the glutes and brace the core; hips level, no sag."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "hammer_curl_dumbbell",
+      "display_name": "Hammer Curl (Dumbbell)",
+      "aliases": ["hammer curls", "db hammer curl", "hammer curl"],
+      "primary_pattern": "curl",
+      "primary_muscles": ["biceps", "brachialis"],
+      "secondary_muscles": ["forearms"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "One dumbbell per hand; the load number is per hand.",
+        "Neutral (thumbs-up) grip; keep the elbows quiet at the sides."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "lateral_raise_dumbbell",
+      "display_name": "Lateral Raise (Dumbbell)",
+      "aliases": ["side raise", "db lateral raise", "lat raise", "lateral raises"],
+      "primary_pattern": "lateral_raise",
+      "primary_muscles": ["side delts"],
+      "secondary_muscles": ["traps"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "One dumbbell per hand; the load number is per hand.",
+        "Lead with the elbows up to shoulder height; no shrugging or swinging."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "bulgarian_split_squat_dumbbell",
+      "display_name": "Bulgarian Split Squat (Dumbbell)",
+      "aliases": ["bss", "rear foot elevated split squat", "rfess", "bulgarian split squat"],
+      "primary_pattern": "lunge",
+      "primary_muscles": ["quadriceps", "glutes"],
+      "secondary_muscles": ["adductors", "core"],
+      "equipment": "dumbbell",
+      "default_load_basis": "per_dumbbell",
+      "permanent_notes": [
+        "Unilateral movement: log the left and right sides separately when reps or load differ.",
+        "One dumbbell per hand; the load number is per hand. Back foot elevated, front shin roughly vertical."
+      ],
+      "updated_at": "2026-01-05"
+    },
+    {
+      "schema_version": "workout_exercises.v2",
+      "movement_id": "standing_calf_raise",
+      "display_name": "Standing Calf Raise",
+      "aliases": ["calf raise", "standing calves", "calf raises"],
+      "primary_pattern": "calf_raise",
+      "primary_muscles": ["calves"],
+      "secondary_muscles": [],
+      "equipment": "bodyweight",
+      "default_load_basis": "bodyweight_only",
+      "permanent_notes": [
+        "Bodyweight by default; if you hold a dumbbell, switch the set to single_dumbbell.",
+        "Full range: stretch at the bottom, pause at the top."
+      ],
+      "updated_at": "2026-01-05"
+    }
+  ]
+}

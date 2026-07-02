@@ -1,0 +1,156 @@
+{
+  "schema_version": "workout_template.v2",
+  "template_id": "example-full-body-a",
+  "display_name": "Example Full Body A",
+  "day_name": "Full Body A",
+  "slot_rule": "Slots run in sequence order. When a slot lists more than one lettered option (for example 3A and 3B) and selection is choose_one, pick exactly one option for the day. selection do_all means perform every option in the slot.",
+  "exercises": [
+    {
+      "sequence": 1,
+      "slot": "1A",
+      "slot_number": 1,
+      "option_letter": "A",
+      "selection": "do_all",
+      "movement_id": "goblet_squat",
+      "display_name": "Goblet Squat",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["10-12", "8-10", "8-10"],
+        "rir": "2",
+        "rest_seconds": 120
+      },
+      "load_basis_default": "single_dumbbell",
+      "unilateral": false,
+      "note_lines": [
+        "Warm up to a working weight, then do 3 hard sets.",
+        "Leave about 2 reps in the tank on each set."
+      ]
+    },
+    {
+      "sequence": 2,
+      "slot": "2A",
+      "slot_number": 2,
+      "option_letter": "A",
+      "selection": "do_all",
+      "movement_id": "dumbbell_bench_press",
+      "display_name": "Dumbbell Bench Press",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["8-12", "8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 120
+      },
+      "load_basis_default": "per_dumbbell",
+      "unilateral": false,
+      "note_lines": [
+        "The load number is per hand.",
+        "Stop each set about 2 reps shy of failure."
+      ]
+    },
+    {
+      "sequence": 3,
+      "slot": "3A",
+      "slot_number": 3,
+      "option_letter": "A",
+      "selection": "choose_one",
+      "movement_id": "ring_row",
+      "display_name": "Ring Row",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["10-15", "10-15", "10-15"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "bodyweight_only",
+      "unilateral": false,
+      "note_lines": [
+        "Slot 3 is your pull for the day: pick one option, ring row or lat pulldown.",
+        "Default option. Adjust foot position to hit the reps."
+      ]
+    },
+    {
+      "sequence": 4,
+      "slot": "3B",
+      "slot_number": 3,
+      "option_letter": "B",
+      "selection": "choose_one",
+      "movement_id": "lat_pulldown",
+      "display_name": "Lat Pulldown",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["10-15", "10-15", "10-15"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "machine_stack",
+      "unilateral": false,
+      "note_lines": [
+        "Slot 3 is your pull for the day: pick one option, ring row or lat pulldown.",
+        "Machine option, good if the rings are taken."
+      ]
+    },
+    {
+      "sequence": 5,
+      "slot": "4A",
+      "slot_number": 4,
+      "option_letter": "A",
+      "selection": "do_all",
+      "movement_id": "romanian_deadlift_dumbbell",
+      "display_name": "Romanian Deadlift (Dumbbell)",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["8-12", "8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "per_dumbbell",
+      "unilateral": false,
+      "note_lines": [
+        "The load number is per hand.",
+        "Hinge from the hips; keep the dumbbells close to the legs."
+      ]
+    },
+    {
+      "sequence": 6,
+      "slot": "5A",
+      "slot_number": 5,
+      "option_letter": "A",
+      "selection": "do_all",
+      "movement_id": "bulgarian_split_squat_dumbbell",
+      "display_name": "Bulgarian Split Squat (Dumbbell)",
+      "target": {
+        "set_rows": 2,
+        "rep_ranges": ["8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "per_dumbbell",
+      "unilateral": true,
+      "note_lines": [
+        "Unilateral: log the left and right sides separately.",
+        "The load number is per hand. The rep range is per side."
+      ]
+    },
+    {
+      "sequence": 7,
+      "slot": "6A",
+      "slot_number": 6,
+      "option_letter": "A",
+      "selection": "do_all",
+      "movement_id": "hammer_curl_dumbbell",
+      "display_name": "Hammer Curl (Dumbbell)",
+      "target": {
+        "set_rows": 2,
+        "rep_ranges": ["12-15", "12-15"],
+        "rir": "1",
+        "rest_seconds": 60
+      },
+      "load_basis_default": "per_dumbbell",
+      "unilateral": false,
+      "note_lines": [
+        "The load number is per hand.",
+        "Optional finisher; a drop set is fine here."
+      ]
+    }
+  ]
+}

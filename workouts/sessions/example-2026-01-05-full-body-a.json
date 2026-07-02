@@ -1,0 +1,336 @@
+{
+  "schema_version": "workout_session.v1",
+  "session_id": "2026-01-05-full-body-a",
+  "date": "2026-01-05",
+  "status": "completed",
+  "template_id": "example-full-body-a",
+  "display_name": "Full Body A",
+  "session_notes": [
+    "Example session that ships with the starter. Delete the example-*.json files once you have logged a couple of your own.",
+    "Everything kept around RIR 2."
+  ],
+  "selected_exercises": [
+    {
+      "slot": "1A",
+      "movement_id": "goblet_squat",
+      "display_name": "Goblet Squat",
+      "role": "squat",
+      "status": "completed",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["10-12", "8-10", "8-10"],
+        "rir": "2",
+        "rest_seconds": 120
+      },
+      "load_basis_default": "single_dumbbell",
+      "session_notes": [],
+      "sets": [
+        {
+          "set_id": "1A-1",
+          "planned_set_number": 1,
+          "side": "both",
+          "load_value": 50,
+          "load_unit": "lb",
+          "load_basis": "single_dumbbell",
+          "reps": 12,
+          "rir": 3,
+          "status": "completed",
+          "set_notes": "Easy opener."
+        },
+        {
+          "set_id": "1A-2",
+          "planned_set_number": 2,
+          "side": "both",
+          "load_value": 50,
+          "load_unit": "lb",
+          "load_basis": "single_dumbbell",
+          "reps": 10,
+          "rir": 2,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "1A-3",
+          "planned_set_number": 3,
+          "side": "both",
+          "load_value": 50,
+          "load_unit": "lb",
+          "load_basis": "single_dumbbell",
+          "reps": 9,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": "Last two reps got grindy."
+        }
+      ]
+    },
+    {
+      "slot": "2A",
+      "movement_id": "dumbbell_bench_press",
+      "display_name": "Dumbbell Bench Press",
+      "role": "horizontal press",
+      "status": "completed",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["8-12", "8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 120
+      },
+      "load_basis_default": "per_dumbbell",
+      "session_notes": [],
+      "sets": [
+        {
+          "set_id": "2A-1",
+          "planned_set_number": 1,
+          "side": "both",
+          "load_value": 40,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 11,
+          "rir": 3,
+          "status": "completed",
+          "set_notes": "40 per hand."
+        },
+        {
+          "set_id": "2A-2",
+          "planned_set_number": 2,
+          "side": "both",
+          "load_value": 40,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 10,
+          "rir": 2,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "2A-3",
+          "planned_set_number": 3,
+          "side": "both",
+          "load_value": null,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 9,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": "Weight not recorded: left blank on purpose because the number was never confirmed."
+        }
+      ]
+    },
+    {
+      "slot": "3A",
+      "movement_id": "ring_row",
+      "display_name": "Ring Row",
+      "role": "horizontal pull",
+      "status": "completed",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["10-15", "10-15", "10-15"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "bodyweight_only",
+      "session_notes": ["Picked the ring row option for slot 3 today."],
+      "sets": [
+        {
+          "set_id": "3A-1",
+          "planned_set_number": 1,
+          "side": "both",
+          "load_value": 0,
+          "load_unit": "lb",
+          "load_basis": "bodyweight_only",
+          "reps": 15,
+          "rir": 3,
+          "status": "completed",
+          "set_notes": "Feet forward for more load."
+        },
+        {
+          "set_id": "3A-2",
+          "planned_set_number": 2,
+          "side": "both",
+          "load_value": 0,
+          "load_unit": "lb",
+          "load_basis": "bodyweight_only",
+          "reps": 13,
+          "rir": 2,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "3A-3",
+          "planned_set_number": 3,
+          "side": "both",
+          "load_value": 0,
+          "load_unit": "lb",
+          "load_basis": "bodyweight_only",
+          "reps": 12,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": ""
+        }
+      ]
+    },
+    {
+      "slot": "4A",
+      "movement_id": "romanian_deadlift_dumbbell",
+      "display_name": "Romanian Deadlift (Dumbbell)",
+      "role": "hinge",
+      "status": "skipped",
+      "skip_reason": "Ran short on time and moved on to finish the session.",
+      "target": {
+        "set_rows": 3,
+        "rep_ranges": ["8-12", "8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "per_dumbbell",
+      "session_notes": [],
+      "sets": []
+    },
+    {
+      "slot": "5A",
+      "movement_id": "bulgarian_split_squat_dumbbell",
+      "display_name": "Bulgarian Split Squat (Dumbbell)",
+      "role": "unilateral squat",
+      "status": "completed",
+      "target": {
+        "set_rows": 2,
+        "rep_ranges": ["8-12", "8-12"],
+        "rir": "2",
+        "rest_seconds": 90
+      },
+      "load_basis_default": "per_dumbbell",
+      "session_notes": ["Logged left and right separately."],
+      "sets": [
+        {
+          "set_id": "5A-1L",
+          "planned_set_number": 1,
+          "side": "left",
+          "load_value": 25,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 10,
+          "rir": 2,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "5A-1R",
+          "planned_set_number": 1,
+          "side": "right",
+          "load_value": 25,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 10,
+          "rir": 2,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "5A-2L",
+          "planned_set_number": 2,
+          "side": "left",
+          "load_value": 25,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 9,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": "Left is the weaker side."
+        },
+        {
+          "set_id": "5A-2R",
+          "planned_set_number": 2,
+          "side": "right",
+          "load_value": 25,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 10,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": ""
+        }
+      ]
+    },
+    {
+      "slot": "6A",
+      "movement_id": "lateral_raise_dumbbell",
+      "display_name": "Lateral Raise (Dumbbell)",
+      "role": "shoulder and arm pump",
+      "status": "completed",
+      "substituted_for_slot": "6A",
+      "target": {
+        "set_rows": 2,
+        "rep_ranges": ["12-15", "12-15"],
+        "rir": "1",
+        "rest_seconds": 60
+      },
+      "load_basis_default": "per_dumbbell",
+      "session_notes": [
+        "Planned slot 6A was Hammer Curl (Dumbbell); swapped in lateral raises and ran each set as a drop set.",
+        "Logged under the movement actually performed (lateral_raise_dumbbell) with substituted_for_slot set to 6A."
+      ],
+      "sets": [
+        {
+          "set_id": "6A-1a",
+          "planned_set_number": 1,
+          "side": "both",
+          "load_value": 15,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 12,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": "Top of the drop."
+        },
+        {
+          "set_id": "6A-1b",
+          "planned_set_number": 1,
+          "side": "both",
+          "load_value": 10,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 8,
+          "rir": 0,
+          "status": "completed",
+          "set_notes": "Dropped to 10s and ran to failure."
+        },
+        {
+          "set_id": "6A-2a",
+          "planned_set_number": 2,
+          "side": "both",
+          "load_value": 15,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 10,
+          "rir": 1,
+          "status": "completed",
+          "set_notes": ""
+        },
+        {
+          "set_id": "6A-2b",
+          "planned_set_number": 2,
+          "side": "both",
+          "load_value": 10,
+          "load_unit": "lb",
+          "load_basis": "per_dumbbell",
+          "reps": 7,
+          "rir": 0,
+          "status": "completed",
+          "set_notes": "Second drop."
+        }
+      ]
+    }
+  ],
+  "set_log_format_example": {
+    "set_id": "2A-1",
+    "planned_set_number": 1,
+    "side": "both",
+    "load_value": 40,
+    "load_unit": "lb",
+    "load_basis": "per_dumbbell",
+    "reps": 10,
+    "rir": 2,
+    "status": "completed",
+    "set_notes": "One dumbbell per hand; 40 means 40 per hand."
+  }
+}
