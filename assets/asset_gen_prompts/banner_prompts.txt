@@ -1,0 +1,93 @@
+GYM CO-PILOT STARTER — BANNER IMAGE GENERATION PROMPTS
+=======================================================
+Target size: 1200x300px (or 2400x600px @2x). Leave clear negative space for the
+project name "Gym Co-Pilot Starter" in a clean sans-serif. Export SVG or transparent PNG.
+Theme cues to weave in: voice-first logging, plain JSON files, an AI agent as the UI,
+"no app", ownership/local-first. Keep it honest and understated — this is a v0.1 starter,
+not a flashy consumer app.
+
+-------------------------------------------------------
+STYLE 1 — Subtle Geometric Minimalism
+Recommended: the default; clean, developer-and-lifter friendly.
+-------------------------------------------------------
+Medium: Vector illustration, flat design
+Subject: Abstract geometric banner where small repeating shapes subtly suggest stacked
+  weight plates and curly-brace / JSON glyphs woven into a seamless tessellation
+Composition: Horizontal banner (1200x300px), small-scale shapes forming a textured
+  background, generous negative space on the right for the project name
+Color palette: Monochromatic slate/graphite with a single chalk-white accent (gym chalk),
+  max 3 colors, low contrast
+Mood: Clean, focused, quietly technical, "the files are the app"
+Details: Shirt-print pattern scale, no bold/loud elements, ensure overlaid text stays readable
+Negative prompts: busy, chaotic, gradient noise, 3D effects, photorealistic dumbbells,
+  drop shadows, glitter, neon, cartoon mascots
+
+-------------------------------------------------------
+STYLE 2 — Bold Technical Circuit
+Recommended: leans into the agent + data-files angle.
+-------------------------------------------------------
+Medium: Digital illustration, technical diagram aesthetic
+Subject: Circuit-board-inspired banner where nodes are set/rep data points and pathways
+  trace the flow from a spoken set to a JSON file
+Composition: Horizontal banner, interconnected pathways and rounded nodes suggesting data
+  flow left-to-right, focal point on the left third, text space on the right
+Color palette: Deep graphite/near-black background with electric teal accents and one warm
+  amber highlight (like a "logged" confirmation)
+Mood: Technical precision, local-first, developer-focused
+Details: Clean 2-3px lines, rounded nodes at intersections, a subtle glow on the active
+  "spoken set -> written JSON" path, flat perspective
+Negative prompts: organic shapes, hand-drawn, sketchy, watercolor, heavy gradients, blur,
+  lens flare, literal gym photos
+
+-------------------------------------------------------
+STYLE 3 — Warm Gradient Flow
+Recommended: friendliest, most approachable for end-users/lifters.
+-------------------------------------------------------
+Medium: Digital illustration, smooth gradient mesh
+Subject: Abstract flowing shapes suggesting motion and momentum between sets — a sense of
+  progress without literal exercise imagery
+Composition: Horizontal banner with diagonal flow from bottom-left to top-right, overlapping
+  translucent shapes, clear area for the project name
+Color palette: Warm gradient (coral -> peach -> cream), smooth transitions, <=60% saturation
+Mood: Approachable, friendly, human, "just talk between sets"
+Details: Soft edges, organic curves, 3-4 translucent layers, keep enough contrast for text
+Negative prompts: geometric patterns, harsh lines, high contrast, dark colors, technical
+  circuitry, grid layouts
+
+-------------------------------------------------------
+STYLE 4 — Abstract Organic Flow
+Recommended: expressive, energetic alternative.
+-------------------------------------------------------
+Medium: Modern digital art, abstract expressionism
+Subject: Fluid organic shapes suggesting transformation — from scattered voice/notes into
+  clean, ordered structure
+Composition: Horizontal banner, asymmetric with negative space on the right for text,
+  shapes emerging from the left edge
+Color palette: Analogous teal -> green -> lime with one warm amber accent, 70-80% saturation
+Mood: Creative, dynamic, forward-moving
+Details: Smooth blob-like shapes, partial transparency, overlapping layers, sense of motion
+Negative prompts: geometric, grid-based, corporate, monochrome, sharp edges, technical
+  diagrams, literal barbells
+
+-------------------------------------------------------
+STYLE 5 — Professional Typography Focus
+Recommended: cleanest for a README hero; lets the tagline carry it.
+-------------------------------------------------------
+Medium: Graphic design, typography-first layout
+Subject: Clean banner built around the tagline "Talk between sets. Own a history that never
+  lies." with a single minimal accent element
+Composition: Horizontal banner, 60-70% negative space, one geometric accent (a thin
+  underline, a single plate-circle, or a curly-brace mark) placed by the rule of thirds
+Color palette: Duotone — graphite + chalk white, or graphite + one teal accent, high contrast
+Mood: Confident, understated, professional, honest
+Details: Strong sans-serif hierarchy (project name large, tagline smaller), one accent shape
+  in the contrasting color, text clarity is paramount
+Negative prompts: busy patterns, multiple elements, decorative flourishes, gradients,
+  textures, illustrations, organic shapes
+
+-------------------------------------------------------
+NOTES
+- Swap the suggested palettes for a brand palette if one is chosen later.
+- Add the project name "Gym Co-Pilot Starter" as a text overlay in a clean sans-serif.
+- Generate 3-5 variations per style and pick one.
+- Keep it honest: no fake "award-winning app" polish — this is a plain-files starter kit.
