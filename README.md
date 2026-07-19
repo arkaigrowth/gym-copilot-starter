@@ -75,15 +75,6 @@ there's exactly one next action. That is the whole interaction, one set at a tim
 
 ---
 
-## Demo
-
-<!-- TODO: embed an asciinema recording here of one voice-to-JSON round trip: dictating a set
-     out loud and the agent logging it into workouts/sessions/*.json. -->
-
-*A short asciinema recording of one voice-to-JSON round trip is planned but not yet recorded.*
-
----
-
 ## How it works
 
 <details>
