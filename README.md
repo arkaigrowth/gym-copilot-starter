@@ -10,7 +10,7 @@
 Your workout tracker is a folder of JSON files plus an AI agent. There's no app.
 
 You talk, the agent logs. Point an AI coding agent (like Codex in the ChatGPT app) at this
-folder, say "gym," and dictate your sets between rounds — *"135 for 8, felt easy."* The agent
+folder, say "gym," and dictate your sets between rounds, like *"135 for 8, felt easy."* The agent
 writes each set into a JSON file, tells you the next set, and can tell you what you lifted last
 time. **The files *are* the app; the agent is the UI.**
 
@@ -18,20 +18,20 @@ time. **The files *are* the app; the agent is the UI.**
 
 ## The problem
 
-- Workout apps make you tap a screen mid-set — and that friction is exactly what kills
+- Workout apps make you tap a screen mid-set, and that friction is exactly what kills
   consistent logging.
 - Your training history is locked inside someone else's app, behind an account and an export
   button.
 - *"What did I do last time?"* is unanswerable when nobody recorded what the load number
-  **meant** — per hand? total? machine stack?
+  **meant** (per hand? total? machine stack?)
 
 ---
 
 ## What you get
 
-- **Just talk between sets.** *"45s, 10 reps, felt easy"* — the agent logs perfectly
+- **Just talk between sets.** *"45s, 10 reps, felt easy"*: the agent logs perfectly
   structured JSON and tells you what's next. No taps, no mid-set menus.
-- **You own everything.** Plain JSON, on your machine, in git — readable by any capable agent.
+- **You own everything.** Plain JSON, on your machine, in git, readable by any capable agent.
   No account, no lock-in, no export button.
 - **A history you can trust.** Every set records its `load_basis`, so *"last time"* never lies,
   and a validator (`scripts/check_workouts.py`) catches logging mistakes before you commit.
@@ -49,11 +49,11 @@ git clone https://github.com/arkaigrowth/gym-copilot-starter.git   # or just cop
 
 # 3. At the gym, paste the boot message from QUICKSTART.md and start dictating.
 
-# Optional — validate a session after logging (needs python3):
+# Optional: validate a session after logging (needs python3):
 python3 scripts/check_workouts.py
 ```
 
-Full walkthrough — creating your own program, the exact first message, how to dictate — is in
+Full walkthrough (creating your own program, the exact first message, how to dictate) is in
 **[QUICKSTART.md](QUICKSTART.md)**.
 
 ---
@@ -61,7 +61,7 @@ Full walkthrough — creating your own program, the exact first message, how to 
 ## What a reply looks like
 
 Every gym reply follows **CHALKLINE** ([docs/display-protocol.md](docs/display-protocol.md)):
-glanceable `**LABEL** data` lines, ending in **SAY** — the one thing to dictate next. After you
+glanceable `**LABEL** data` lines, ending in **SAY**, the one thing to dictate next. After you
 say *"50 for 12, felt easy,"* the agent answers like this:
 
 > **LOGGED** 1A-1 Goblet Squat · 50 lb single dumbbell x12 · "felt easy"
@@ -72,6 +72,15 @@ say *"50 for 12, felt easy,"* the agent answers like this:
 
 Notice the load basis is spelled out (*single dumbbell*), your note is echoed back verbatim, and
 there's exactly one next action. That is the whole interaction, one set at a time.
+
+---
+
+## Demo
+
+<!-- TODO: embed an asciinema recording here of one voice-to-JSON round trip: dictating a set
+     out loud and the agent logging it into workouts/sessions/*.json. -->
+
+*A short asciinema recording of one voice-to-JSON round trip is planned but not yet recorded.*
 
 ---
 
@@ -133,7 +142,7 @@ sequenceDiagram
 
 ## File map
 
-The repo is small on purpose — read it top to bottom and you understand the whole system.
+The repo is small on purpose: read it top to bottom and you understand the whole system.
 
 ```
 gym-copilot-starter/
@@ -160,7 +169,7 @@ gym-copilot-starter/
     └── workout_today.mjs      ← builds a compact "today card" for the next day
 ```
 
-Everything with `example-` in the name is demo data — delete it once you've logged a couple of
+Everything with `example-` in the name is demo data, delete it once you've logged a couple of
 your own workouts. The `sessions/` files are the source of truth; `state.json`, `today.json`,
 and `derived/` are rebuildable caches you never edit by hand.
 
@@ -172,19 +181,19 @@ and `derived/` are rebuildable caches you never edit by hand.
 |-------------|----------|------------------------------|
 | **Hevy / Strong** | polished, tap-driven mobile logging | Beautiful apps, but you tap a screen mid-set and your data lives in their cloud. |
 | **Spreadsheets** | owning your own data | You keep the file, but editing rows and columns mid-workout is brutal. |
-| **Notes / voice memos** | zero-friction capture | Nothing to tap-fight, but zero structure — no queryable history, no validation. |
+| **Notes / voice memos** | zero-friction capture | Nothing to tap-fight, but zero structure: no queryable history, no validation. |
 | **Gym Co-Pilot Starter** | talking, then owning the record | Voice-first via an AI agent, local plain-JSON you own, load-basis-aware history, agent-agnostic. |
 
 In prose:
 
-- **Hevy / Strong** are the polished incumbents. Great UI — but it's a *tap-driven* UI, and the
+- **Hevy / Strong** are the polished incumbents. Great UI, but it's a *tap-driven* UI, and the
   history is theirs, not yours.
 - **Spreadsheets** give you ownership without the app lock-in, but nobody wants to fight cells
   between sets, and there's nothing enforcing that "45" meant per-hand.
 - **Notes and voice memos** are the lowest-friction capture there is, and also the least useful
   later: no structure, no history you can query, no validator.
 - **Gym Co-Pilot Starter** is the combination those miss: you *talk* (no taps), you *own* plain
-  JSON in git, and the data model plus validator make "last time" trustworthy — with any capable
+  JSON in git, and the data model plus validator make "last time" trustworthy, with any capable
   agent, not one vendor's.
 
 ---
@@ -195,7 +204,7 @@ The design is deliberately boring where it counts:
 
 - **Plain JSON, in git.** Every workout is a file you can read, diff, back up, and grep. No
   database, no binary blobs, no account.
-- **Agent-agnostic.** The rules live in `AGENTS.md` and the specs in `docs/` — any capable
+- **Agent-agnostic.** The rules live in `AGENTS.md` and the specs in `docs/`; any capable
   coding agent can pick this up and behave the same way.
 - **Rebuildable caches.** `state.json` and the `derived/` files are conveniences; if one ever
   disagrees with your `sessions/`, the sessions win and the helper scripts rebuild the rest.
@@ -204,7 +213,7 @@ The design is deliberately boring where it counts:
 
 ## Start here
 
-Open **[QUICKSTART.md](QUICKSTART.md)** — it walks you through your first session end to end:
+Open **[QUICKSTART.md](QUICKSTART.md)**: it walks you through your first session end to end:
 pointing the agent at this folder, creating your own program via
 **[docs/template-authoring.md](docs/template-authoring.md)**, the exact first message to paste,
 how to dictate, and how to check it worked. The schemas behind it all live in
@@ -216,7 +225,7 @@ how to dictate, and how to check it worked. The schemas behind it all live in
 
 This is a **v0.1 starter kit**, not a finished product. It ships with one example program day and
 one example logged session so you can see the shape, then author your own. It works with any
-capable coding agent, but it hasn't been battle-tested across every one — expect to tune the
+capable coding agent, but it hasn't been battle-tested across every one; expect to tune the
 `AGENTS.md` rules to your agent and your routine. Issues and improvements welcome.
 
 ---
@@ -225,12 +234,11 @@ capable coding agent, but it hasn't been battle-tested across every one — expe
 
 Born from a multi-agent steelman review of a personal AI-first workout tracker. The reply format
 is the **CHALKLINE** protocol ([docs/display-protocol.md](docs/display-protocol.md)). No external
-code dependencies to credit — the Python checker uses only the standard library, and the
+code dependencies to credit: the Python checker uses only the standard library, and the
 rebuilders are plain Node.
 
 ---
 
 ## License
 
-No license file yet — all rights reserved by default while one is chosen. If you want to build
-on this today, open an issue and ask.
+MIT. See [LICENSE](LICENSE) for the full text.
