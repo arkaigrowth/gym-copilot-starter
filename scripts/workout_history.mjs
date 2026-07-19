@@ -9,7 +9,7 @@
 // - Dropset segments (set_id 6A-1a/1b/1c) collapse into one set with
 //   segments preserved and reps summed; top load = heaviest segment.
 // - Per-side rows (4A-1L/1R) collapse into one set with per-side detail.
-// - Hevy rows (workouts_endpoint.matched_workouts only — the other copy in
+// - Hevy rows (workouts_endpoint.matched_workouts only; the other copy in
 //   that file is incomplete) are tagged approximate: true; weight_kg is
 //   converted to lb; Hevy has no load_basis so basis falls back to the
 //   catalog default and is flagged.

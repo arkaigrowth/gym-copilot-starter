@@ -62,7 +62,7 @@ if (lastTemplateLinked) {
 const statePath = path.join(root, "workouts/state.json");
 const prev = fs.existsSync(statePath) ? readJson(statePath) : {};
 
-// local date, not UTC — staleness rules compare against `date +%F`
+// local date, not UTC; staleness rules compare against `date +%F`
 const localDate = new Date().toLocaleDateString("en-CA");
 
 const state = {

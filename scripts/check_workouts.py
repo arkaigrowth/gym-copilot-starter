@@ -161,7 +161,7 @@ def check_workouts(root):
             mid = ex.get("movement_id")
             slot = ex.get("slot")
             if mid and not resolves(mid):
-                errors.append(f"{name} slot {slot}: movement_id {mid!r} not in catalog — add a catalog entry or fix the id")
+                errors.append(f"{name} slot {slot}: movement_id {mid!r} not in catalog; add a catalog entry or fix the id")
             ex_status = ex.get("status")
             if ex_status is not None and ex_status not in EXERCISE_STATUS:
                 errors.append(f"{name} slot {slot}: exercise status {ex_status!r} invalid")
@@ -223,7 +223,7 @@ def check_workouts(root):
                 errors.append(f"state.json: last_completed {lc_id} has status {session_status[lc_id]!r}")
             completed_dates = [d for i, d in session_dates.items() if session_status.get(i) == "completed"]
             if lc.get("date") and completed_dates and lc["date"] < max(completed_dates):
-                warnings.append("state.json: last_completed is older than the newest completed session — run the rebuild script")
+                warnings.append("state.json: last_completed is older than the newest completed session; run the rebuild script")
 
     # --- constraints.json ---
     c_path = wdir / "constraints.json"
@@ -260,7 +260,7 @@ def check_workouts(root):
                 nt = (state.get("position") or {}).get("next_template_id")
                 if gen_for and nt and gen_for != nt:
                     warnings.append(
-                        f"today.json was generated for {gen_for!r} but state points at {nt!r} — regenerate or ignore it"
+                        f"today.json was generated for {gen_for!r} but state points at {nt!r}; regenerate or ignore it"
                     )
 
     return errors, warnings
@@ -280,7 +280,7 @@ def main():
             print(f"ERROR: {e}")
         for w in warnings:
             print(f"warn:  {w}")
-        print(f"{'OK' if not errors else 'FAIL'} — {len(errors)} error(s), {len(warnings)} warning(s)")
+        print(f"{'OK' if not errors else 'FAIL'}: {len(errors)} error(s), {len(warnings)} warning(s)")
     return 1 if errors else 0
 
 

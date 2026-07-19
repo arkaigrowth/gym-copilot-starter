@@ -1,7 +1,7 @@
 # Authoring Your Own Program
 
 The starter ships with one example day (`Full Body A`). To track *your* routine,
-you don't hand-write JSON — you paste your program into a thread and the agent
+you don't hand-write JSON; you paste your program into a thread and the agent
 generates the files, then you review them together.
 
 ## What the agent creates
@@ -22,7 +22,7 @@ movement give: sets × rep range, how hard (RIR or "leave 2 in the tank"), and r
 Mention if a slot is a "pick one of these" choice, and if a movement is done per
 side (like split squats or single-arm rows).
 
-You don't need to know load numbers — those get logged when you actually train.
+You don't need to know load numbers; those get logged when you actually train.
 
 ## Copy-paste authoring prompt
 
@@ -55,7 +55,7 @@ My routine:
 You paste:
 
 > Day: Push A.
-> 1) Dumbbell bench press — 3 sets of 8-12, leave about 2 in the tank, rest ~2 min.
+> 1) Dumbbell bench press, 3 sets of 8-12, leave about 2 in the tank, rest ~2 min.
 > 2) Then either overhead dumbbell press or lateral raises, 3 sets of 12-15, rest 90s.
 > 3) Finish with hammer curls, 2 sets of 12-15, near failure.
 
@@ -88,7 +88,7 @@ the hammer curl. `dumbbell_bench_press`, `overhead_press_dumbbell`,
 `lateral_raise_dumbbell`, and `hammer_curl_dumbbell` already exist in the starter
 catalog, so no new catalog entries are needed here.
 
-If you'd named a movement the catalog doesn't have — say "pec deck" — the agent
+If you'd named a movement the catalog doesn't have (say "pec deck"), the agent
 would add a `workout_exercises.v2` entry first:
 
 ```json
@@ -111,6 +111,6 @@ would add a `workout_exercises.v2` entry first:
 
 Once your program is in, update `workouts/state.json` so `position.next_template_id`
 points at the day you'll do first (or just run `node scripts/workout_state.mjs` to
-rebuild it from your sessions). Then delete the `example-*.json` files — the
-example template, its index entry, and the example session — so your history
+rebuild it from your sessions). Then delete the `example-*.json` files (the
+example template, its index entry, and the example session) so your history
 starts clean.

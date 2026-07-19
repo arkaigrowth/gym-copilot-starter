@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build workouts/today.json — the compact (~3KB) pre-workout card the
+// Build workouts/today.json: the compact (~3KB) pre-workout card the
 // co-pilot reads mid-workout instead of a ~2,500-line template.
 //
 //   node scripts/workout_today.mjs [--root .] [--template <template_id>]
@@ -65,7 +65,7 @@ for (const ex of template.exercises) {
   groups.get(ex.slot_number).push(ex);
 }
 
-const dayType = template.day_name; // e.g. "Upper B" — key into substitutions.json
+const dayType = template.day_name; // e.g. "Upper B", key into substitutions.json
 const slots = [...groups.entries()].map(([slotNumber, exs]) => {
   const selection = exs[0].selection || (exs.length > 1 ? "choose_one" : "do_all");
   const options = exs.map((ex) => ({

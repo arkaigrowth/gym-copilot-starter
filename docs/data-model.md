@@ -2,20 +2,20 @@
 
 Every file under `workouts/` is plain JSON. This doc is the contract: the agent
 writes files that match these shapes, and `scripts/check_workouts.py` enforces
-them. `schema_version` strings are the compatibility gate — don't change them
+them. `schema_version` strings are the compatibility gate; don't change them
 casually.
 
 Layer summary:
 
 - **Sessions are the source of truth.** `state.json`, `today.json`, and anything
   under `derived/` are rebuildable caches. If a cache disagrees with the sessions,
-  the sessions are right — rebuild the cache.
+  the sessions are right; rebuild the cache.
 - Three note layers: **permanent** movement notes (in the catalog), **session**
   notes (one workout), and **set** notes (one performed set).
 
 ---
 
-## `workouts/exercises.json` — movement catalog (`workout_exercises.v2`)
+## `workouts/exercises.json`: movement catalog (`workout_exercises.v2`)
 
 Top level: `{ "schema_version": "workout_exercises.v2", "updated_at": "YYYY-MM-DD",
 "exercises": [ ...entries ] }`.
@@ -41,7 +41,7 @@ alias) before it's written. If it doesn't, the agent asks and adds an entry.
 
 ---
 
-## `workouts/templates/*.json` — planned program (`workout_template.v2`)
+## `workouts/templates/*.json`: planned program (`workout_template.v2`)
 
 A template is a plan: slots, options, rep targets, rest. It is not a log.
 
@@ -64,7 +64,7 @@ Each template exercise:
 |---|---|
 | `sequence` | integer order across the whole template |
 | `slot` | label like `"1A"`, `"3B"` |
-| `slot_number` | the number part (`1`, `3`) — options that share a slot_number are alternatives |
+| `slot_number` | the number part (`1`, `3`); options that share a slot_number are alternatives |
 | `option_letter` | the letter part (`"A"`, `"B"`) |
 | `selection` | `"choose_one"` (pick one lettered option for the day) or `"do_all"` (perform every option in the slot) |
 | `movement_id` | resolves in the catalog |
@@ -98,7 +98,7 @@ Lists every template so scripts can find them:
 
 ---
 
-## `workouts/sessions/*.json` — performed workout (`workout_session.v1`)
+## `workouts/sessions/*.json`: performed workout (`workout_session.v1`)
 
 The source of truth. Filename: `<YYYY-MM-DD>-<slug>.json` (example files are
 prefixed `example-` so you can delete them all at once).
@@ -126,7 +126,7 @@ Each session exercise:
 | `role` | short role label (`"horizontal press"`) |
 | `status` | `planned` \| `in_progress` \| `completed` \| `skipped` |
 | `skip_reason` | present only when `status` is `skipped` |
-| `substituted_for_slot` | present when the movement replaced a planned slot's option — set to that slot (`"6A"`). See guardrail below. |
+| `substituted_for_slot` | present when the movement replaced a planned slot's option; set to that slot (`"6A"`). See guardrail below. |
 | `target` | same shape as the template target |
 | `load_basis_default` | expected basis |
 | `session_notes` | notes for this exercise today |
@@ -141,7 +141,7 @@ Each set:
 | `side` | `both` \| `left` \| `right` \| `alternating` |
 | `load_value` | number, `0` for bodyweight, or `null` **only** with an explaining `set_notes` |
 | `load_unit` | e.g. `"lb"` |
-| `load_basis` | see enum — the basis that actually applied to this set |
+| `load_basis` | see enum below; the basis that actually applied to this set |
 | `reps` | integer, or `null` for a pure-duration hold |
 | `duration_seconds` | present for timed holds (planks, carries); optional otherwise |
 | `rir` | reps in reserve, or `null` |
@@ -153,7 +153,7 @@ movement's `movement_id`. If slot 6A's planned option was Hammer Curl and the
 athlete did lateral raises, the exercise gets `movement_id:
 "lateral_raise_dumbbell"` **and** `substituted_for_slot: "6A"`. Choosing a
 different lettered option that's already in the slot (3A ring row vs 3B lat
-pulldown) is a normal `choose_one` selection, not a substitution — no
+pulldown) is a normal `choose_one` selection, not a substitution; no
 `substituted_for_slot` needed.
 
 **`set_log_format_example`.** Every session file ends with one example set object,
@@ -161,7 +161,7 @@ so an agent that opens only the session file learns the exact write format.
 
 ---
 
-## `workouts/state.json` — program pointer (`workout_state.v0`, derived)
+## `workouts/state.json`: program pointer (`workout_state.v0`, derived)
 
 ```
 {
@@ -184,7 +184,7 @@ derivable).
 
 ---
 
-## `workouts/constraints.json` — train-around list (`workout_constraints.v0`)
+## `workouts/constraints.json`: train-around list (`workout_constraints.v0`)
 
 Empty by default (`{"schema_version":"workout_constraints.v0","constraints":[]}`).
 Each constraint:
@@ -196,7 +196,7 @@ Each constraint:
   "status": "active",                 // active | resolved
   "avoid_patterns": ["lunge"],        // movement patterns to filter out of menus
   "avoid_movement_ids": ["bulgarian_split_squat_dumbbell"],
-  "allow_note": "cranky knee — keep it pain-free, regress before skipping",
+  "allow_note": "cranky knee, keep it pain-free, regress before skipping",
   "started": "YYYY-MM-DD",
   "last_reviewed": "YYYY-MM-DD"
 }
@@ -204,11 +204,11 @@ Each constraint:
 
 Active constraints are what the co-pilot surfaces on the FLAG line and uses to
 auto-filter substitution menus, so the athlete doesn't have to re-state them every
-session. (Example above uses a generic "cranky knee" — fill in your own.)
+session. (Example above uses a generic "cranky knee"; fill in your own.)
 
 ---
 
-## `workouts/substitutions.json` — structured menus (`workout_substitutions.v0`, optional)
+## `workouts/substitutions.json`: structured menus (`workout_substitutions.v0`, optional)
 
 Not shipped in the starter, but `scripts/workout_today.mjs` reads it if present.
 Shape: `day_types → slot_number → menu`, so substitution options live once per
@@ -242,7 +242,7 @@ day-type instead of being duplicated in every template.
 
 ---
 
-## `load_basis` — what the load number means
+## `load_basis`: what the load number means
 
 Always record what a load number represents, so history never compares apples to
 oranges. Dictation inference is how you turn what the athlete says into a basis.
@@ -259,9 +259,9 @@ oranges. Dictation inference is how you turn what the athlete says into a basis.
 | `external_added` | added load only (vest, belt, chains, backpack) | "35 vest" → 35 external_added |
 | `assistance` | assistance load on an assisted-bodyweight machine | "60 assist" |
 | `bodyweight_only` | no external load | log `load_value: 0` |
-| `unknown` | messy import only; avoid during live logging | — |
+| `unknown` | messy import only; avoid during live logging | n/a |
 
-Plus one sentinel: **`confirm_load_basis`** — allowed only as a
+Plus one sentinel: **`confirm_load_basis`**, allowed only as a
 `load_basis_default` placeholder meaning "ask before the first set." It must
 **never** appear on a logged set; by the time you write a set you know the basis.
 

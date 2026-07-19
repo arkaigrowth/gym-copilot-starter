@@ -1,13 +1,13 @@
-GYM CO-PILOT STARTER — BANNER IMAGE GENERATION PROMPTS
+GYM CO-PILOT STARTER: BANNER IMAGE GENERATION PROMPTS
 =======================================================
 Target size: 1200x300px (or 2400x600px @2x). Leave clear negative space for the
 project name "Gym Co-Pilot Starter" in a clean sans-serif. Export SVG or transparent PNG.
 Theme cues to weave in: voice-first logging, plain JSON files, an AI agent as the UI,
-"no app", ownership/local-first. Keep it honest and understated — this is a v0.1 starter,
+"no app", ownership/local-first. Keep it honest and understated. This is a v0.1 starter,
 not a flashy consumer app.
 
 -------------------------------------------------------
-STYLE 1 — Subtle Geometric Minimalism
+STYLE 1: Subtle Geometric Minimalism
 Recommended: the default; clean, developer-and-lifter friendly.
 -------------------------------------------------------
 Medium: Vector illustration, flat design
@@ -23,7 +23,7 @@ Negative prompts: busy, chaotic, gradient noise, 3D effects, photorealistic dumb
   drop shadows, glitter, neon, cartoon mascots
 
 -------------------------------------------------------
-STYLE 2 — Bold Technical Circuit
+STYLE 2: Bold Technical Circuit
 Recommended: leans into the agent + data-files angle.
 -------------------------------------------------------
 Medium: Digital illustration, technical diagram aesthetic
@@ -40,11 +40,11 @@ Negative prompts: organic shapes, hand-drawn, sketchy, watercolor, heavy gradien
   lens flare, literal gym photos
 
 -------------------------------------------------------
-STYLE 3 — Warm Gradient Flow
+STYLE 3: Warm Gradient Flow
 Recommended: friendliest, most approachable for end-users/lifters.
 -------------------------------------------------------
 Medium: Digital illustration, smooth gradient mesh
-Subject: Abstract flowing shapes suggesting motion and momentum between sets — a sense of
+Subject: Abstract flowing shapes suggesting motion and momentum between sets, a sense of
   progress without literal exercise imagery
 Composition: Horizontal banner with diagonal flow from bottom-left to top-right, overlapping
   translucent shapes, clear area for the project name
@@ -55,11 +55,11 @@ Negative prompts: geometric patterns, harsh lines, high contrast, dark colors, t
   circuitry, grid layouts
 
 -------------------------------------------------------
-STYLE 4 — Abstract Organic Flow
+STYLE 4: Abstract Organic Flow
 Recommended: expressive, energetic alternative.
 -------------------------------------------------------
 Medium: Modern digital art, abstract expressionism
-Subject: Fluid organic shapes suggesting transformation — from scattered voice/notes into
+Subject: Fluid organic shapes suggesting transformation, from scattered voice/notes into
   clean, ordered structure
 Composition: Horizontal banner, asymmetric with negative space on the right for text,
   shapes emerging from the left edge
@@ -70,7 +70,7 @@ Negative prompts: geometric, grid-based, corporate, monochrome, sharp edges, tec
   diagrams, literal barbells
 
 -------------------------------------------------------
-STYLE 5 — Professional Typography Focus
+STYLE 5: Professional Typography Focus
 Recommended: cleanest for a README hero; lets the tagline carry it.
 -------------------------------------------------------
 Medium: Graphic design, typography-first layout
@@ -78,7 +78,7 @@ Subject: Clean banner built around the tagline "Talk between sets. Own a history
   lies." with a single minimal accent element
 Composition: Horizontal banner, 60-70% negative space, one geometric accent (a thin
   underline, a single plate-circle, or a curly-brace mark) placed by the rule of thirds
-Color palette: Duotone — graphite + chalk white, or graphite + one teal accent, high contrast
+Color palette: Duotone, graphite + chalk white, or graphite + one teal accent, high contrast
 Mood: Confident, understated, professional, honest
 Details: Strong sans-serif hierarchy (project name large, tagline smaller), one accent shape
   in the contrasting color, text clarity is paramount
@@ -90,4 +90,4 @@ NOTES
 - Swap the suggested palettes for a brand palette if one is chosen later.
 - Add the project name "Gym Co-Pilot Starter" as a text overlay in a clean sans-serif.
 - Generate 3-5 variations per style and pick one.
-- Keep it honest: no fake "award-winning app" polish — this is a plain-files starter kit.
+- Keep it honest: no fake "award-winning app" polish; this is a plain-files starter kit.
